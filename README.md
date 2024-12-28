@@ -1,3 +1,3 @@
-# Projects2023 Full Stack web app
-# Projects2023 Data Science Project
-# Projects2023  Game using 
+# Projects2023 BGGSCweb app
+# Projects2023 BGGSC analytics
+# Projects2023 BoGiGameSChool
